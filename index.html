@@ -1,77 +1,160 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh">
 <head>
 <meta charset="UTF-8">
-<title>Terms of Service for EchoLoop</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EchoLoop Terms of Service 服务条款</title>
 <style>
-body {
-  max-width: 800px;
-  margin: 40px auto;
-  padding: 0 24px;
-  font-family: Arial, Helvetica, sans-serif;
-  line-height: 1.7;
-  color: #222;
-  font-size: 16px;
-}
-h1 {
-  font-size: 24px;
-  margin-bottom: 8px;
-}
-.update-date {
-  color: #555;
-  margin-bottom: 24px;
-}
-h2 {
-  font-size: 18px;
-  margin-top: 22px;
-  margin-bottom: 6px;
-}
-p {
-  margin: 10px 0;
-}
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, "PingFang SC", "Segoe UI", Roboto, "Noto Sans SC", sans-serif; line-height: 1.75; color: #1A1B1C; background: #FFFBF3; }
+  .header { background: linear-gradient(135deg, #007E7A, #00A69F); color: #fff; padding: 28px 20px; text-align: center; }
+  .header h1 { font-size: 22px; font-weight: 700; letter-spacing: 0.5px; }
+  .header p { font-size: 13px; opacity: 0.92; margin-top: 6px; }
+  .lang-switch { margin-top: 14px; }
+  .lang-switch button { background: rgba(255,255,255,0.16); color: #fff; border: 1px solid rgba(255,255,255,0.45); border-radius: 16px; padding: 6px 18px; font-size: 14px; cursor: pointer; margin: 0 4px; transition: background .15s; }
+  .lang-switch button.active { background: #fff; color: #007E7A; font-weight: 600; }
+  .content { max-width: 760px; margin: 0 auto; padding: 28px 18px 72px; }
+  .content h2 { font-size: 18px; margin: 28px 0 10px; color: #007E7A; }
+  .content p, .content li { font-size: 15px; color: #333; }
+  .content ul { padding-left: 22px; margin: 8px 0; }
+  .content li { margin: 5px 0; }
+  .content strong { color: #1A1B1C; }
+  .meta { color: #6B7280; font-size: 13px; margin-top: 6px; }
+  hr { border: none; border-top: 1px solid #E4E3DD; margin: 30px 0; }
+  .lang-zh, .lang-en { display: none; }
+  body.zh .lang-zh { display: block; }
+  body.en .lang-en { display: block; }
+  code { background: #F3F4F6; padding: 1px 6px; border-radius: 4px; font-size: 13px; }
 </style>
 </head>
-<body>
-<h1>Terms of Service for EchoLoop</h1>
-<div class="update-date">Last updated: 2026-12-03</div>
+<body class="en">
 
-<p>These Terms of Service (“Terms”) govern your access to and use of the EchoLoop mobile application (“App”), published by Benjamin Weng. By downloading, installing, or using EchoLoop, you agree to be bound by these Terms. If you do not agree with any part of these Terms, you must not use the App.</p>
+<div class="header">
+  <h1>EchoLoop 循声听写</h1>
+  <p>Terms of Service · 服务条款</p>
+  <div class="lang-switch">
+    <button id="btn-zh" onclick="setLang('zh')">中文</button>
+    <button id="btn-en" class="active" onclick="setLang('en')">English</button>
+  </div>
+</div>
 
-<h2>1. License</h2>
-<p>We grant you a perpetual, non-exclusive, non-transferable license to use EchoLoop on compatible Android devices that you own or control. This is a one-time purchase license, not a subscription. You may not copy, modify, reverse engineer, decompile, redistribute, sell, rent or sublicense the App.</p>
+<div class="content">
 
-<h2>2. One‑Time Purchase</h2>
-<p>EchoLoop is offered as a one‑time paid purchase via Google Play. After completing payment, you receive the right to use the App according to this license. Your purchase is processed by Google Play under Google’s payment terms.</p>
+  <!-- ===================== English ===================== -->
+  <section class="lang-en">
+    <p class="meta">Last updated: December 3, 2026 · Effective: December 3, 2026</p>
+    <p class="meta">Developer: Weng Bin (翁斌) · Contact: echoloop_feed@qq.com</p>
+    <hr>
 
-<h2>3. Updates</h2>
-<p>We are not obligated to provide future updates, bug fixes or new features. If updates are released, they remain subject to these Terms.</p>
+    <p>These Terms of Service (“Terms”) govern your access to and use of the EchoLoop mobile application (“App”), published by Benjamin Weng. By downloading, installing, or using EchoLoop, you agree to be bound by these Terms. If you do not agree with any part of these Terms, you must not use the App.</p>
 
-<h2>4. User Responsibilities</h2>
-<p>You agree to use the App only for lawful purposes. You shall not use the App in any way that violates applicable local, national or international laws.</p>
+    <h2>1. License</h2>
+    <p>We grant you a perpetual, non-exclusive, non-transferable license to use EchoLoop on compatible Android devices that you own or control. This is a one-time purchase license, not a subscription. You may not copy, modify, reverse engineer, decompile, redistribute, sell, rent or sublicense the App.</p>
 
-<h2>5. Disclaimers</h2>
-<p>THE APP IS PROVIDED “AS IS” AND “AS AVAILABLE” WITHOUT WARRANTIES OF ANY KIND, EITHER EXPRESS OR IMPLIED. We do not warrant that the App will be uninterrupted, error-free, secure or compatible with all devices or Android versions. To the fullest extent permitted by law, we disclaim all implied warranties including merchantability, fitness for a particular purpose and non-infringement.</p>
+    <h2>2. One-Time Purchase</h2>
+    <p>EchoLoop is offered as a one-time paid purchase via Google Play. After completing payment, you receive the right to use the App according to this license. Your purchase is processed by Google Play under Google’s payment terms.</p>
 
-<h2>6. Limitation of Liability</h2>
-<p>To the maximum extent allowed by applicable law, we shall not be liable for any indirect, incidental, special, consequential or punitive damages arising out of your use or inability to use the App. Our total aggregate liability shall not exceed the amount you paid for the App.</p>
+    <h2>3. Updates</h2>
+    <p>We are not obligated to provide future updates, bug fixes or new features. If updates are released, they remain subject to these Terms.</p>
 
-<h2>7. Refund</h2>
-<p>Refund requests are governed by the Google Play refund policy and applicable local consumer law (including EEA and UK consumer rights). We do not independently process refunds. All refund claims must be submitted through Google Play.</p>
+    <h2>4. User Responsibilities</h2>
+    <p>You agree to use the App only for lawful purposes. You shall not use the App in any way that violates applicable local, national or international laws.</p>
 
-<h2>8. Intellectual Property</h2>
-<p>All intellectual property rights in EchoLoop, including code, graphics, design and trademarks, remain the property of Weng Bin (翁斌).</p>
+    <h2>5. Disclaimers</h2>
+    <p>THE APP IS PROVIDED “AS IS” AND “AS AVAILABLE” WITHOUT WARRANTIES OF ANY KIND, EITHER EXPRESS OR IMPLIED. We do not warrant that the App will be uninterrupted, error-free, secure or compatible with all devices or Android versions. To the fullest extent permitted by law, we disclaim all implied warranties including merchantability, fitness for a particular purpose and non-infringement.</p>
 
-<h2>9. Changes to Terms</h2>
-<p>We may revise these Terms from time to time. The updated version will be published on this page with a new “last updated” date. Continued use of the App after changes means you accept the revised Terms.</p>
+    <h2>6. Limitation of Liability</h2>
+    <p>To the maximum extent allowed by applicable law, we shall not be liable for any indirect, incidental, special, consequential or punitive damages arising out of your use or inability to use the App. Our total aggregate liability shall not exceed the amount you paid for the App.</p>
 
-<h2>10. Governing Law</h2>
-<p>These Terms shall be governed by the law of the People’s Republic of China. Where mandatory consumer law in the European Economic Area or the United Kingdom applies, those mandatory consumer rights shall not be excluded.</p>
+    <h2>7. Refund</h2>
+    <p>Refund requests are governed by the Google Play refund policy and applicable local consumer law (including EEA and UK consumer rights). We do not independently process refunds. All refund claims must be submitted through Google Play.</p>
 
-<h2>11. Contact</h2>
-<p>If you have questions about these Terms, you may contact us at:<br>
-+8613691169881<br>
-Room 602, Unit 2, Building 3, Tianxiangyi Zhongli, Minzhuang South Road, Sijiqing, Haidian District, Beijing, China</p>
+    <h2>8. Intellectual Property</h2>
+    <p>All intellectual property rights in EchoLoop, including code, graphics, design and trademarks, remain the property of Weng Bin (翁斌).</p>
+
+    <h2>9. Changes to Terms</h2>
+    <p>We may revise these Terms from time to time. The updated version will be published on this page with a new “last updated” date. Continued use of the App after changes means you accept the revised Terms.</p>
+
+    <h2>10. Governing Law</h2>
+    <p>These Terms shall be governed by the law of the People’s Republic of China. Where mandatory consumer law in the European Economic Area or the United Kingdom applies, those mandatory consumer rights shall not be excluded.</p>
+
+    <h2>11. Contact</h2>
+    <p>If you have questions about these Terms, you may contact us at:</p>
+    <ul>
+      <li>Email: <strong>echoloop_feed@qq.com</strong></li>
+      <li>Phone: +86 136 9116 9881</li>
+      <li>Address: Room 602, Unit 2, Building 3, Tianxiangyi Zhongli, Minzhuang South Road, Sijiqing, Haidian District, Beijing, China</li>
+    </ul>
+
+    <hr>
+    <p class="meta">These Terms apply to the Android version of EchoLoop.</p>
+  </section>
+
+  <!-- ===================== 中文 ===================== -->
+  <section class="lang-zh">
+    <p class="meta">最后更新：2026年12月3日 · 生效日期：2026年12月3日</p>
+    <p class="meta">开发者：翁斌 · 联系方式：echoloop_feed@qq.com</p>
+    <hr>
+
+    <p>本服务条款（下称“本条款”）适用于您对 EchoLoop 移动应用（下称“本应用”）的访问与使用。本应用由 Benjamin Weng（翁斌）发布。下载、安装或使用 EchoLoop，即表示您同意受本条款约束；如您不同意本条款的任何内容，请勿使用本应用。</p>
+
+    <h2>1. 许可</h2>
+    <p>我们授予您一项永久、非独占、不可转让的许可，允许您在您拥有或控制的兼容 Android 设备上使用 EchoLoop。本许可为一次性购买许可，而非订阅。您不得复制、修改、逆向工程、反编译、再分发、出售、出租或再许可本应用。</p>
+
+    <h2>2. 一次性购买</h2>
+    <p>EchoLoop 通过 Google Play 以一次性付费方式提供。完成付款后，您即依据本许可获得使用本应用的权利。您的购买由 Google Play 依据 Google 的支付条款处理。</p>
+
+    <h2>3. 更新</h2>
+    <p>我们没有义务提供后续更新、缺陷修复或新功能。如发布更新，该等更新仍受本条款约束。</p>
+
+    <h2>4. 用户责任</h2>
+    <p>您同意仅为合法目的使用本应用。您不得以任何违反适用的地方、国家或国际法律的方式使用本应用。</p>
+
+    <h2>5. 免责声明</h2>
+    <p>本应用按“现状”和“现有可用”提供，不附带任何明示或默示的保证。我们不保证本应用不中断、无错误、安全，或与所有设备及 Android 版本兼容。在适用法律允许的最大范围内，我们否认一切默示保证，包括适销性、特定用途适用性及不侵权。</p>
+
+    <h2>6. 责任限制</h2>
+    <p>在适用法律允许的最大范围内，对于因您使用或无法使用本应用而产生的任何间接、附带、特殊、后果性或惩罚性损害，我们概不承担责任。我们的累计责任总额不超过您为本应用支付的金额。</p>
+
+    <h2>7. 退款</h2>
+    <p>退款请求受 Google Play 退款政策及适用的当地消费者法律（包括欧洲经济区与英国的消费者权利）约束。我们不自行处理退款，所有退款申请均须通过 Google Play 提交。</p>
+
+    <h2>8. 知识产权</h2>
+    <p>EchoLoop 的全部知识产权，包括代码、图形、设计及商标，均归翁斌（Weng Bin）所有。</p>
+
+    <h2>9. 条款变更</h2>
+    <p>我们可能不时修订本条款。更新后的版本将发布在本页面，并注明新的“最后更新”日期。变更后继续使用本应用，即视为您接受修订后的条款。</p>
+
+    <h2>10. 适用法律</h2>
+    <p>本条款受中华人民共和国法律管辖。如适用欧洲经济区或英国的强制性消费者法律，该等强制性消费者权利不受排除。</p>
+
+    <h2>11. 联系我们</h2>
+    <p>如您对本条款有任何疑问，可通过以下方式联系我们：</p>
+    <ul>
+      <li>邮箱：<strong>echoloop_feed@qq.com</strong></li>
+      <li>电话：+86 136 9116 9881</li>
+      <li>地址：中国北京市海淀区四季青闵庄南路天香颐中里3号楼2单元602室</li>
+    </ul>
+
+    <hr>
+    <p class="meta">本条款适用于 EchoLoop 安卓版。</p>
+  </section>
+
+</div>
+
+<script>
+(function () {
+  function setLang(l) {
+    document.body.className = (l === 'en') ? 'en' : 'zh';
+    document.getElementById('btn-zh').className = (l === 'zh') ? 'active' : '';
+    document.getElementById('btn-en').className = (l === 'en') ? 'active' : '';
+  }
+  window.setLang = setLang;
+  try {
+    if (navigator.language && navigator.language.toLowerCase().indexOf('zh') >= 0) setLang('zh');
+  } catch (e) {}
+})();
+</script>
 
 </body>
 </html>
